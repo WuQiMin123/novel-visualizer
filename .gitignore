@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Environment
+.env
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+data/*/
+
+# Frontend
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Egg info
+*.egg-info/
+
+# Virtual environment
+backend/.venv/
+
+# Uploaded novel files
+backend/data/*/
+
+# Logs
+*.log
+.vite/
+
+# Test files
+test_*.txt
+sample.txt
